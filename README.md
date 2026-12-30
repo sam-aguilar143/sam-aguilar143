@@ -31,8 +31,9 @@ I'm passionate about programming, problem-solving, and continuously expanding my
 
 **Tools & Concepts**
 
-- Git & GitHub
-- Linux
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 - Model-View-Controller (MVC)
 - Object-Oriented Programming (OOP)
 - UML
