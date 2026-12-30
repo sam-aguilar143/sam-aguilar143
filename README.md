@@ -38,7 +38,7 @@ I'm passionate about programming, problem-solving, and continuously expanding my
 - Object-Oriented Programming (OOP)
 - UML
 
-  ## 🔭 Future Interests
+## 🔭 Future Interests
 
 I'm particularly interested in exploring and developing my skills in:
 
