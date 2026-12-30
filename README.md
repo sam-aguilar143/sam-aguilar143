@@ -38,6 +38,17 @@ I'm passionate about programming, problem-solving, and continuously expanding my
 - Object-Oriented Programming (OOP)
 - UML
 
+  ## 🔭 Future Interests
+
+I'm particularly interested in exploring and developing my skills in:
+
+- 🔐 Cybersecurity and application security.
+- 🤖 Artificial Intelligence and Machine Learning.
+- 🧠 Neural Networks and Large Language Models (LLMs).
+- 💻 Software Development and secure applications.
+
+My goal is to continuously learn, build practical projects, and eventually contribute to the development of secure and intelligent software solutions.
+
 ## 🚀 Featured Projects
 
 ### Clinical Patient Records Management System
