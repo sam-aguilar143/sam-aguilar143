@@ -19,7 +19,7 @@ I'm passionate about programming, problem-solving, and continuously expanding my
 
 **Programming Languages**
 
-- Java
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 - Python
 - C++
 - JavaScript
